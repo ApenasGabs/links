@@ -1,5 +1,5 @@
 import { useState, type ReactElement } from "react";
-import { Globe, MoreVertical, Share, Sparkles } from "lucide-react";
+import { Globe, MoreVertical, Rocket, Share, Sparkles } from "lucide-react";
 import { DecorativeBackdrop } from "./components/DecorativeBackdrop";
 import { LinkThumbnail } from "./components/LinkThumbnail";
 import { ShareModal } from "./components/ShareModal";
@@ -41,7 +41,7 @@ export const App = (): ReactElement => {
       >
         <LinkThumbnail id={link.id} />
         <div className="flex-1 px-3 text-center">
-          <span className="block text-[16px] sm:text-[17px] font-semibold leading-snug text-[#0B3C5D] group-hover:text-[#072940] transition-colors">
+          <span className="block text-[16px] sm:text-[17px] font-semibold leading-snug text-brand group-hover:text-brand-hover transition-colors">
             {link.title}
           </span>
         </div>
@@ -55,7 +55,7 @@ export const App = (): ReactElement => {
             url: link.url,
           })
         }
-        className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-2 text-slate-400 hover:bg-slate-100 hover:text-[#0B3C5D] transition-colors cursor-pointer"
+        className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-2 text-slate-400 hover:bg-slate-100 hover:text-brand transition-colors cursor-pointer"
         aria-label={`Opções para ${link.title}`}
         title="Compartilhar ou copiar link"
       >
@@ -65,7 +65,7 @@ export const App = (): ReactElement => {
   );
 
   return (
-    <div className="relative min-h-screen w-full bg-[#D6F3FF] text-[#0B3C5D] flex flex-col items-center justify-between px-4 py-5 sm:py-7">
+    <div className="relative min-h-screen w-full bg-canvas text-brand flex flex-col items-center justify-between px-4 py-5 sm:py-7">
       <DecorativeBackdrop />
 
       {/* Main Centered Container (Linktree Mobile-First Width) */}
@@ -76,7 +76,7 @@ export const App = (): ReactElement => {
             href="https://apenasgabs.dev"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-10 h-10 rounded-full bg-[#F3F4EC]/95 shadow-sm flex items-center justify-center text-[#0F172A] hover:scale-105 transition-transform"
+            className="w-10 h-10 rounded-full bg-pill/95 shadow-sm flex items-center justify-center text-ink hover:scale-105 transition-transform"
             aria-label="Ir para o Portfólio apenasgabs.dev"
             title="apenasgabs.dev"
           >
@@ -91,7 +91,7 @@ export const App = (): ReactElement => {
                 url: PROFILE_DATA.canonicalUrl,
               })
             }
-            className="w-10 h-10 rounded-full bg-[#F3F4EC]/95 shadow-sm flex items-center justify-center text-[#0F172A] hover:scale-105 transition-transform cursor-pointer"
+            className="w-10 h-10 rounded-full bg-pill/95 shadow-sm flex items-center justify-center text-ink hover:scale-105 transition-transform cursor-pointer"
             aria-label="Compartilhar página de links"
             title="Compartilhar links.apenasgabs.dev"
           >
@@ -101,15 +101,15 @@ export const App = (): ReactElement => {
 
         {/* Profile Avatar with GDG-Style Rainbow Tech Ring */}
         <div className="relative mb-3">
-          <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-[#040B14] p-1.5 shadow-lg flex items-center justify-center">
+          <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-avatar-outer p-1.5 shadow-lg flex items-center justify-center">
             <div
               className="w-full h-full rounded-full p-[3.5px]"
               style={{
                 background:
-                  "conic-gradient(from 180deg, #EF4444, #F59E0B, #22C55E, #06B6D4, #3B82F6, #A855F7, #EF4444)",
+                  "conic-gradient(from 180deg, rgb(239, 68, 68), rgb(245, 158, 11), rgb(34, 197, 94), rgb(6, 182, 212), rgb(59, 130, 246), rgb(168, 85, 247), rgb(239, 68, 68))",
               }}
             >
-              <div className="w-full h-full rounded-full bg-[#06192D] overflow-hidden flex items-center justify-center">
+              <div className="w-full h-full rounded-full bg-avatar-inner overflow-hidden flex items-center justify-center">
                 {!avatarError ? (
                   <img
                     src={PROFILE_DATA.avatarUrl}
@@ -128,11 +128,11 @@ export const App = (): ReactElement => {
         </div>
 
         {/* Profile Title & Bio */}
-        <h1 className="text-[26px] sm:text-[30px] font-extrabold tracking-tight text-[#0B3C5D] text-center leading-tight">
+        <h1 className="text-[26px] sm:text-[30px] font-extrabold tracking-tight text-brand text-center leading-tight">
           {PROFILE_DATA.handle}
         </h1>
 
-        <p className="mt-1.5 max-w-[400px] text-center text-[14.5px] sm:text-[16px] font-medium text-[#0B3C5D]/90 leading-snug px-2">
+        <p className="mt-1.5 max-w-[400px] text-center text-[14.5px] sm:text-[16px] font-medium text-brand/90 leading-snug px-2">
           {PROFILE_DATA.bio}
         </p>
 
@@ -145,7 +145,7 @@ export const App = (): ReactElement => {
             href="https://apenasgabs.dev"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#0B3C5D] hover:text-[#072940] hover:scale-110 transition-transform p-1"
+            className="text-brand hover:text-brand-hover hover:scale-110 transition-transform p-1"
             aria-label="Portfólio Oficial (apenasgabs.dev)"
             title="Portfólio Oficial — apenasgabs.dev"
           >
@@ -156,7 +156,7 @@ export const App = (): ReactElement => {
             href="https://github.com/ApenasGabs"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#0B3C5D] hover:text-[#072940] hover:scale-110 transition-transform p-1"
+            className="text-brand hover:text-brand-hover hover:scale-110 transition-transform p-1"
             aria-label="GitHub (@ApenasGabs)"
             title="GitHub — @ApenasGabs"
           >
@@ -177,7 +177,7 @@ export const App = (): ReactElement => {
             href="https://linkedin.com/in/apenasgabs"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#0B3C5D] hover:text-[#072940] hover:scale-110 transition-transform p-1"
+            className="text-brand hover:text-brand-hover hover:scale-110 transition-transform p-1"
             aria-label="LinkedIn (Gabriel Rodrigues)"
             title="LinkedIn — Gabriel Rodrigues"
           >
@@ -195,9 +195,11 @@ export const App = (): ReactElement => {
         <section className="w-full mb-5" aria-labelledby="section-portfolio">
           <h2
             id="section-portfolio"
-            className="text-center text-[16px] sm:text-[17px] font-bold text-[#0B3C5D] mb-2.5"
+            className="flex items-center justify-center gap-2 text-center text-[16px] sm:text-[17px] font-bold text-brand mb-2.5"
           >
-            🚀 Portfólio Oficial 🚀
+            <Rocket className="w-4 h-4 text-rose-500 shrink-0" aria-hidden="true" />
+            <span>Portfólio Oficial</span>
+            <Rocket className="w-4 h-4 text-rose-500 shrink-0" aria-hidden="true" />
           </h2>
           <div className="flex flex-col gap-3">
             {featuredLinks.map(renderCard)}
@@ -208,9 +210,11 @@ export const App = (): ReactElement => {
         <section className="w-full mb-4" aria-labelledby="section-networks">
           <h2
             id="section-networks"
-            className="text-center text-[16px] sm:text-[17px] font-bold text-[#0B3C5D] mb-2.5"
+            className="flex items-center justify-center gap-2 text-center text-[16px] sm:text-[17px] font-bold text-brand mb-2.5"
           >
-            🚀 Redes &amp; Código 🚀
+            <Rocket className="w-4 h-4 text-rose-500 shrink-0" aria-hidden="true" />
+            <span>Redes &amp; Código</span>
+            <Rocket className="w-4 h-4 text-rose-500 shrink-0" aria-hidden="true" />
           </h2>
           <div className="flex flex-col gap-3">
             {networkLinks.map(renderCard)}
@@ -219,12 +223,12 @@ export const App = (): ReactElement => {
       </main>
 
       {/* Clean Minimal Footer */}
-      <footer className="relative z-10 mt-6 pb-2 text-center text-xs font-semibold text-[#0B3C5D]/75">
+      <footer className="relative z-10 mt-6 pb-2 text-center text-xs font-semibold text-brand/75">
         <a
           href="https://apenasgabs.dev"
           target="_blank"
           rel="noopener noreferrer"
-          className="hover:text-[#0B3C5D] transition-colors"
+          className="hover:text-brand transition-colors"
         >
           links.apenasgabs.dev
         </a>

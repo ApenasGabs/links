@@ -38,18 +38,18 @@ export const ShareModal = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/50 backdrop-blur-xs p-4"
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/60 p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="share-modal-title"
       onClick={onClose}
     >
       <div
-        className="w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl border border-sky-100 text-[#0B3C5D] animate-in fade-in zoom-in-95 duration-150"
+        className="w-full max-w-md rounded-3xl bg-white p-6 shadow-card border border-sky-100 text-brand"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between pb-4 border-b border-slate-100">
-          <h3 id="share-modal-title" className="text-lg font-bold text-[#0B3C5D]">
+          <h3 id="share-modal-title" className="text-lg font-bold text-brand">
             Compartilhar link
           </h3>
           <button
@@ -63,7 +63,7 @@ export const ShareModal = ({
         </div>
 
         <div className="mt-4 rounded-2xl bg-sky-50/80 p-4 border border-sky-100">
-          <p className="text-sm font-bold text-[#0B3C5D] truncate">{title}</p>
+          <p className="text-sm font-bold text-brand truncate">{title}</p>
           <p className="text-xs text-sky-800/80 truncate mt-0.5">{url}</p>
         </div>
 
@@ -71,7 +71,7 @@ export const ShareModal = ({
           <button
             type="button"
             onClick={() => void handleCopy()}
-            className="flex w-full items-center justify-center gap-2.5 rounded-2xl bg-[#0B3C5D] px-4 py-3.5 text-sm font-semibold text-white hover:bg-[#092f4a] transition-colors cursor-pointer"
+            className="flex w-full items-center justify-center gap-2.5 rounded-2xl bg-brand px-4 py-3.5 text-sm font-semibold text-white hover:bg-brand-hover transition-colors cursor-pointer"
           >
             {copied ? (
               <>
@@ -90,7 +90,7 @@ export const ShareModal = ({
             <button
               type="button"
               onClick={() => void handleNativeShare()}
-              className="flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-[#0B3C5D] hover:bg-slate-50 transition-colors cursor-pointer"
+              className="flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-brand hover:bg-slate-50 transition-colors cursor-pointer"
             >
               <Share2 className="w-4 h-4" />
               <span>Compartilhar</span>
@@ -100,7 +100,7 @@ export const ShareModal = ({
               href={url}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-[#0B3C5D] hover:bg-slate-50 transition-colors"
+              className="flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-brand hover:bg-slate-50 transition-colors"
             >
               <ExternalLink className="w-4 h-4" />
               <span>Abrir link</span>

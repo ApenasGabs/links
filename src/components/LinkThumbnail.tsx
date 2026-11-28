@@ -8,23 +8,22 @@ interface LinkThumbnailProps {
 export const LinkThumbnail = ({ id }: LinkThumbnailProps): ReactElement => {
   if (id === "portfolio") {
     return (
-      <div className="relative w-14 h-14 rounded-xl bg-[#04101E] flex items-center justify-center overflow-hidden shrink-0 shadow-sm">
-        {/* Tech Rainbow Border Circle */}
-        <svg viewBox="0 0 64 64" className="w-12 h-12">
+      <div className="relative w-14 h-14 rounded-xl bg-avatar-inner flex items-center justify-center overflow-hidden shrink-0 shadow-sm">
+        <svg viewBox="0 0 64 64" className="w-12 h-12" aria-hidden="true">
           <defs>
             <linearGradient id="portGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#EF4444" />
-              <stop offset="28%" stopColor="#F59E0B" />
-              <stop offset="55%" stopColor="#22C55E" />
-              <stop offset="80%" stopColor="#3B82F6" />
-              <stop offset="100%" stopColor="#A855F7" />
+              <stop offset="0%" stopColor="rgb(239, 68, 68)" />
+              <stop offset="28%" stopColor="rgb(245, 158, 11)" />
+              <stop offset="55%" stopColor="rgb(34, 197, 94)" />
+              <stop offset="80%" stopColor="rgb(59, 130, 246)" />
+              <stop offset="100%" stopColor="rgb(168, 85, 247)" />
             </linearGradient>
           </defs>
           <circle
             cx="32"
             cy="32"
             r="27"
-            fill="#06192D"
+            fill="rgb(6, 25, 45)"
             stroke="url(#portGrad)"
             strokeWidth="3.5"
           />
@@ -32,7 +31,7 @@ export const LinkThumbnail = ({ id }: LinkThumbnailProps): ReactElement => {
             x="32"
             y="29"
             textAnchor="middle"
-            fill="#38BDF8"
+            fill="rgb(56, 189, 248)"
             fontSize="11"
             fontWeight="800"
             fontFamily="Plus Jakarta Sans, sans-serif"
@@ -43,7 +42,7 @@ export const LinkThumbnail = ({ id }: LinkThumbnailProps): ReactElement => {
             x="32"
             y="42"
             textAnchor="middle"
-            fill="#FFFFFF"
+            fill="rgb(255, 255, 255)"
             fontSize="8.5"
             fontWeight="700"
             fontFamily="Plus Jakarta Sans, sans-serif"
@@ -57,7 +56,7 @@ export const LinkThumbnail = ({ id }: LinkThumbnailProps): ReactElement => {
 
   if (id === "github") {
     return (
-      <div className="relative w-14 h-14 rounded-xl bg-[#0D1117] flex items-center justify-center overflow-hidden shrink-0 shadow-sm border border-slate-800">
+      <div className="relative w-14 h-14 rounded-xl bg-social-github flex items-center justify-center overflow-hidden shrink-0 shadow-sm border border-slate-800">
         <svg
           viewBox="0 0 24 24"
           className="w-8 h-8 text-white fill-current"
@@ -74,7 +73,7 @@ export const LinkThumbnail = ({ id }: LinkThumbnailProps): ReactElement => {
   }
 
   return (
-    <div className="relative w-14 h-14 rounded-xl bg-[#0A66C2] flex items-center justify-center overflow-hidden shrink-0 shadow-sm">
+    <div className="relative w-14 h-14 rounded-xl bg-social-linkedin flex items-center justify-center overflow-hidden shrink-0 shadow-sm">
       <svg
         viewBox="0 0 24 24"
         className="w-7 h-7 text-white fill-current"
