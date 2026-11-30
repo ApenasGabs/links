@@ -1,0 +1,13 @@
+{
+  "name": "apenasgabs-links",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    {
+      "pattern": "links.apenasgabs.dev",
+      "custom_domain": true
+    }
+  ]
+}

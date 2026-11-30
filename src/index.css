@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-canvas: rgb(214 243 255);
+    --color-brand: rgb(11 60 93);
+    --color-brand-hover: rgb(7 41 64);
+    --color-pill: rgb(243 244 236);
+    --color-ink: rgb(15 23 42);
+    --color-avatar-outer: rgb(4 11 20);
+    --color-avatar-inner: rgb(6 25 45);
+    --color-social-github: rgb(13 17 23);
+    --color-social-linkedin: rgb(10 102 194);
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-canvas);
+    color: var(--color-brand);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+}
